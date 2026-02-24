@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>PAGINA</title>
+
+    <style>
+        body{
+            margin:0;
+            font-family: Arial, Helvetica, sans-serif;
+            background: linear-gradient(to right, #f7c6d9, white);
+        }
+
+        .contenedor{
+            width:100%;
+            height:100vh;
+        }
+
+        .menu{
+            width:25%;
+            background:#efe3b3;
+            padding-top:40px;
+            text-align:center;
+            vertical-align:top;
+        }
+
+        .contenido{
+            width:75%;
+            text-align:center;
+            padding:30px;
+        }
+
+        .btn{
+            display:block;
+            margin:20px auto;
+            padding:15px;
+            width:70%;
+            background:#3b4cca;
+            color:white;
+            text-decoration:none;
+            font-size:20px;
+            border-radius:15px;
+            transition:0.3s;
+        }
+
+        .btn:hover{
+            background:#1f2a8a;
+            transform:scale(1.05);
+        }
+
+        .caja{
+            background:white;
+            border-radius:20px;
+            padding:30px;
+            margin-top:20px;
+            box-shadow:0px 0px 10px rgba(0,0,0,0.2);
+        }
+
+        .secciones{
+            display:flex;
+            justify-content:space-around;
+            margin-top:20px;
+        }
+
+        .card{
+            width:30%;
+            background:#f4f4f4;
+            padding:20px;
+            border-radius:15px;
+        }
+
+        .links a{
+            display:block;
+            margin:10px;
+            padding:10px;
+            background:#dcd0ff;
+            border-radius:10px;
+            text-decoration:none;
+        }
+
+        marquee{
+            position:fixed;
+            bottom:0;
+            width:100%;
+            background:#dba6be;
+            padding:10px;
+        }
+
+        img{
+            max-width:100%;
+        }
+
+    </style>
+
+    <script>
+        function mostrarBienvenidos(){
+            document.getElementById("inicio").style.display="none";
+            document.getElementById("menuBienvenidos").style.display="block";
+        }
+
+        function cambiarImagen(){
+            let img = document.getElementById("infografia");
+
+            if(img.src.includes("infografia2")){
+                img.src="imagenes/infografia.png";
+            }else{
+                img.src="imagenes/infografia2.png";
+            }
+        }
+        function regresarInicio(){
+            document.getElementById("inicio").style.display="block";
+            document.getElementById("menuBienvenidos").style.display="none";
+        }
+
+    </script>
+
+</head>
+
+<body>
+
+<table class="contenedor" border="1">
+
+<tr>
+<td colspan="2" align="center" style="background:#f2c8d7;">
+    <img src="imagenes/logo.png" width="120">
+</td>
+</tr>
+
+<tr>
+
+<td class="menu">
+
+    <a class="btn" href="#" onclick="mostrarBienvenidos()">BIENVENIDOS</a>
+    <a class="btn" href="empleados.html">EMPLEADOS</a>
+
+</td>
+
+<td class="contenido">
+
+    <div id="inicio" class="caja">
+        <h1 style="color:#a03ca3;">BIENVENIDO A ITT </h1>
+        <p>Selecciona una opcion del menu para comenzar</p>
+    </div>
+
+    <div id="menuBienvenidos" class="caja" style="display:none;">
+        <button onclick="regresarInicio()" class="btn">REGRESAR</button>
+
+        <h2>BIENVENIDOS A TECNM (INFORMATICA)</h2>
+
+        <div class="secciones">
+
+            <div class="card">
+                <img src="imagenes/logoinfo.png" alt="Descripción de la imagen" />   
+                <h3>Datos de la Carrera</h3>
+                <p> 
+                    <p> MISION: </p>
+                    Formar ingenieros en tecnologias de informacion y comunicaciones, impulsores del desarrollo de una sociedad justa, equitativa y humana, capaces de responder a los retos de la modernizacion, a traves de aprendizajes significativos y de calidad.
+                </p>
+                <p>
+                    <p>VISION:</p>
+                    Ser un plan de estudios aplopiado para la formacion de profesionales distinguidos por brindar productos y servicios de alta calidad a la sociedad y por su contribucion al desarrollo del estado y del pais dentro del proceso de internacionalizacion. 
+                </p>
+                <p>
+                    VALORES:
+                    <p>1. Resolucion: Es la capacidad para resolver problemas.</p>
+                    <p>2. Pertenencia: Orgullo de formar parte de la Institucion, plenamente identificado, convencido, y comprometido con la mision y la vision del tecnologico.</p>
+                    <p>3. Profesionalismo: Ser etico, respetuoso, competente y mantenerse actualizado constantemente.</p>
+                    <p>4. Compromiso Social: Desempeñarse con espiritu de servicio y coadyuvar, a traves de la educacion tecnologica del medio ambiente.</p>
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>Infografia</h3>
+                <img id="infografia" src="imagenes/infografia.png">
+                <br><br>
+                <button onclick="cambiarImagen()">Cambiar Imagen</button>
+            </div>
+
+            <div class="card links">
+                <h3>Enlaces</h3>
+                <a href="https://www.youtube.com/watch?v=7twVObHF24M" target="_blank">Video Explicativo JS</a>
+                <a href="https://www.facebook.com/TecNMTijuana" target="_blank">Facebook TECNM</a>
+                <a href="https://www.tijuana.tecnm.mx/" target="_blank">Pagina Oficial TECNM</a>
+            </div>
+
+        </div>
+
+    </div>
+
+</td>
+
+</tr>
+
+</table>
+
+<marquee>TODOS LOS DERECHOS RESERVADOS TECNM</marquee>
+
+</body>
+</html>
